@@ -24,7 +24,7 @@ In separate terminal windows execute the following:
 
 NOTE - for the keyboard controls to work the teleop terminal needs to be the 'active' window
 
-(assets/turtlesim-teleop.gif)
+![Turtlesim Demo](assets/turtlesim-teleop.gif)
 
 ---
 
@@ -32,4 +32,4 @@ ACTIVITY 2 - Watch a turtle chase spawned objects around on the screen
 
 `ros2 launch my_robot_bringup turtlesim_catch_them_all.launch.xml`
 
-(assets/turtlesim-auto.gif)
+![Turtlesim Demo](assets/turtlesim-auto.gif)
